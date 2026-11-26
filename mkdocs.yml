@@ -1,0 +1,59 @@
+site_name: hr2d
+site_description: Hartigan 2D classification of cryo-EM particle images with a RELION-style pose search
+site_url: https://lederman-group.github.io/HR2D-Hartigan-2DClassification/
+repo_url: https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification
+repo_name: Lederman-Group/HR2D-Hartigan-2DClassification
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.arithmatex:
+      generic: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Tutorial: tutorial.md
+  - Usage:
+    - 2D Classification: classification.md
+    - Analysis: analysis.md
+  - Method:
+    - The Method: method.md
+    - Conventions: relion_conventions.md

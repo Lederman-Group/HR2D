@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.27", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hr2d"
+authors = [
+  { name = "David Silva Sanchez", email = "david.silva@yale.edu" },
+  { name = "Roy R. Lederman", email = "roy.lederman@yale.edu" },
+  { name = "Roey Yadgar" },
+]
+urls = {repository = "https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification/" }
+dynamic = ["version"]
+description = "Hartigan 2D classification for cryo-EM with RELION-style pose search (PyTorch/GPU)"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = ["torch>=2.1", "numpy", "scipy", "pandas", "mrcfile", "starfile", "pyyaml", "tqdm", "matplotlib", "psutil"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib", "scikit-learn", "ruff", "pre-commit"]
+docs = ["mkdocs", "mkdocs-material"]
+
+[project.scripts]
+hr2d = "hr2d.cli:main"
+
+[tool.hatch.version]
+source = "vcs"
+
+[tool.hatch.build.hooks.vcs]
+version-file = "src/hr2d/_version.py"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+# pycodestyle (PEP 8), pyflakes, pep8-naming, isort, bugbear
+select = ["E", "W", "F", "N", "I", "B"]
