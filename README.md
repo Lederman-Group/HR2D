@@ -72,7 +72,7 @@ from the code's names to the paper's symbols. The angle, origin and CTF conventi
 
 All the input STAR files, run scripts and config files, every method's results, the simulated
 datasets, the analysis scripts and the instructions to reproduce our results are available on
-[Zenodo](TBA) (TBA). The experimental
+[Zenodo](https://doi.org/10.5281/zenodo.24563010) (DOI 10.5281/zenodo.24563010). The experimental
 particle images are public on [EMPIAR](https://www.ebi.ac.uk/empiar/) (EMPIAR-10028, 10076, 10096
 and 10180). These results were obtained with the version of HR2D tagged `paper-runs`.
 

@@ -26,7 +26,7 @@ SNR 0.1, classified in under a minute. [2D classification](classification.md) li
 
 All the input STAR files, run scripts and config files, every method's results, the simulated
 datasets, the analysis scripts and the instructions are available on
-[Zenodo](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- TODO: Zenodo DOI -->. The experimental
+[Zenodo](https://doi.org/10.5281/zenodo.24563010). The experimental
 particle images are public on [EMPIAR](https://www.ebi.ac.uk/empiar/) (EMPIAR-10028, 10076, 10096
 and 10180). These results were obtained with the version of `hr2d` tagged `paper-runs`.
 

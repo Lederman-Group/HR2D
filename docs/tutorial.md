@@ -9,7 +9,7 @@ signal-to-noise ratio of 0.1. It runs in under a minute on one GPU.
 ## 1. Download the data
 
 Download `tutorial.zip` (26 MB) from the paper's
-[Zenodo record](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- TODO: Zenodo DOI --> and unzip it:
+[Zenodo record](https://doi.org/10.5281/zenodo.24563010) and unzip it:
 
 ```bash
 unzip tutorial.zip && cd tutorial
