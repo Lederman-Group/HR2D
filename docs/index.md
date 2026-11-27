@@ -37,9 +37,9 @@ assistant, under direction and supervision of the authors. The code has been rev
 earlier JAX implementation, [hartigan_2dclassification](https://github.com/Lederman-Group/hartigan_2dclassification)
 (now archived), with RELION's 2D classification machinery, reimplemented in PyTorch with
 [RELION](https://github.com/3dem/relion)'s source code as the reference. See the
-[README](https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification/#llm-disclosure) for details.
+[README](https://github.com/Lederman-Group/HR2D/#llm-disclosure) for details.
 
 ## Contact
 
 Please submit bug reports, feature requests, or general feedback as a
-[GitHub issue](https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification/issues).
+[GitHub issue](https://github.com/Lederman-Group/HR2D/issues).

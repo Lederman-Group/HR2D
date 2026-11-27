@@ -9,7 +9,7 @@ authors = [
   { name = "Roy R. Lederman", email = "roy.lederman@yale.edu" },
   { name = "Roey Yadgar" },
 ]
-urls = {repository = "https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification/" }
+urls = {repository = "https://github.com/Lederman-Group/HR2D/" }
 dynamic = ["version"]
 description = "Hartigan 2D classification for cryo-EM with RELION-style pose search (PyTorch/GPU)"
 requires-python = ">=3.10"

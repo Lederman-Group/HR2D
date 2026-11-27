@@ -12,7 +12,7 @@ version, so that pip does not pick a PyTorch build that does not match your driv
 mamba create -n hr2d python==3.11
 mamba activate hr2d
 pip install torch --index-url https://download.pytorch.org/whl/cu124   # insert your CUDA version!
-pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification.git"
+pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D.git"
 ```
 
 To find your CUDA version, run `nvidia-smi`: the version appears in the top right corner of the
@@ -26,7 +26,7 @@ python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_
     The paper's results were obtained with the version tagged `paper-runs`. To install
     exactly that version, append `@paper-runs` to the git URL:
     ```bash
-    pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification.git@paper-runs"
+    pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D.git@paper-runs"
     ```
 
 ## Editable installation
@@ -34,8 +34,8 @@ python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_
 To change the code, or to use the analysis scripts in `scripts/` (they are not installed by pip):
 
 ```bash
-git clone https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification.git
-cd HR2D-Hartigan-2DClassification
+git clone https://github.com/Lederman-Group/HR2D.git
+cd HR2D
 pip install -e ".[dev]"
 pytest tests            # on a GPU node
 ```

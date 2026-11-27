@@ -1,8 +1,8 @@
 site_name: hr2d
 site_description: Hartigan 2D classification of cryo-EM particle images with a RELION-style pose search
-site_url: https://lederman-group.github.io/HR2D-Hartigan-2DClassification/
-repo_url: https://github.com/Lederman-Group/HR2D-Hartigan-2DClassification
-repo_name: Lederman-Group/HR2D-Hartigan-2DClassification
+site_url: https://lederman-group.github.io/HR2D/
+repo_url: https://github.com/Lederman-Group/HR2D
+repo_name: Lederman-Group/HR2D
 
 theme:
   name: material
