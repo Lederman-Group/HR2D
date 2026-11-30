@@ -1,8 +1,9 @@
 name: Deploy docs
 
-# Manual only while the repository is private: a GitHub Pages site is public even when the repository
-# is not. When the repository goes public, add `push: branches: [main]` and enable Pages (gh-pages).
+# Builds the MkDocs site and pushes it to the gh-pages branch (created on the first run).
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 jobs:
