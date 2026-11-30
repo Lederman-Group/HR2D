@@ -12,7 +12,7 @@ version, so that pip does not pick a PyTorch build that does not match your driv
 mamba create -n hr2d python==3.11
 mamba activate hr2d
 pip install torch --index-url https://download.pytorch.org/whl/cu124   # insert your CUDA version!
-pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D.git"
+pip install hr2d
 ```
 
 To find your CUDA version, run `nvidia-smi`: the version appears in the top right corner of the
@@ -24,7 +24,7 @@ python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_
 
 !!! note "The paper's version"
     The paper's results were obtained with the version tagged `paper-runs`. To install
-    exactly that version, append `@paper-runs` to the git URL:
+    exactly that version, install it from GitHub:
     ```bash
     pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D.git@paper-runs"
     ```

@@ -1,8 +1,8 @@
 name: Publish to PyPI
 
 # Runs when a GitHub release is published. Needs a trusted publisher set up for this repository on
-# PyPI first (https://docs.pypi.org/trusted-publishers/), and `version` in pyproject.toml raised
-# for every release.
+# PyPI first (https://docs.pypi.org/trusted-publishers/). The version comes from the release's git
+# tag (v<major>.<minor>.<patch>, read by hatch-vcs).
 on:
   release:
     types: [published]

@@ -23,7 +23,7 @@ version. For example, with `mamba`:
 mamba create -n hr2d python==3.11
 mamba activate hr2d
 pip install torch --index-url https://download.pytorch.org/whl/cu124   # insert your CUDA version!
-pip install "hr2d @ git+https://github.com/Lederman-Group/HR2D.git"
+pip install hr2d
 ```
 
 Choose a PyTorch CUDA build compatible with your NVIDIA driver using the PyTorch installation instructions (https://pytorch.org/get-started/locally/). The command above uses CUDA 12.4.
