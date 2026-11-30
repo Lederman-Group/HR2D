@@ -1,0 +1,7 @@
+# hr2d tutorial: the simulated geometric set at SNR 0.1. Run from this folder: hr2d run config_geometric.yaml
+star: dataset_geometric_01/starfile.star
+project_dir: dataset_geometric_01
+out_dir: hr2d_geometric
+n_classes: 4
+iterations: 20
+image_sign: light-on-dark
